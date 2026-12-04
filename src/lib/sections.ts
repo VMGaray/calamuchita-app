@@ -128,6 +128,7 @@ export const sectionCategories = {
     { label: "Aberturas de aluminio", desc: "Ventanas, puertas y cerramientos", href: "/directorio/commerce?cat=aberturas-aluminio", bg: "bg-brand-slate/10", color: "text-brand-slate" },
     { label: "Accesorios", desc: "Bijouterie, bolsos y complementos", href: "/directorio/commerce?cat=accesorios", bg: "bg-brand-earth/10", color: "text-brand-earth" },
     { label: "Elementos de seguridad", desc: "Ropa de trabajo, EPP y señalética", href: "/directorio/commerce?cat=elementos-seguridad", bg: "bg-brand-slate/10", color: "text-brand-slate" },
+    { label: "Envases e Insumos", desc: "Envases, descartables e insumos para comercios", href: "/directorio/commerce?cat=envases-insumos", bg: "bg-brand-charcoal/10", color: "text-brand-charcoal" },
     { label: "Fábrica de Espumantes", desc: "Producción y venta de espumantes", href: "/directorio/commerce?cat=fabrica-espumantes", bg: "bg-rose-100", color: "text-rose-700" },
     { label: "Forrajería", desc: "Alimentos y productos rurales", href: "/directorio/commerce?cat=forrajeria", bg: "bg-brand-earth/10", color: "text-brand-earth" },
     { label: "Hogar", desc: "Muebles y decoración", href: "/directorio/commerce?cat=hogar", bg: "bg-brand-earth/10", color: "text-brand-earth" },

@@ -7,7 +7,7 @@ import {
   Utensils, Coffee, Beer, Wine, ShoppingBag, Clock, Wheat, Pizza, Beef,
   Truck, Mountain, Printer, CreditCard, Briefcase, Gift,
   Dumbbell, PersonStanding, Timer, Wind, Tag, Video, ShieldCheck, Cog, Snowflake, Bone, Sofa, Target, FileText, Fence, Cake, Sun, PenTool, Brush, Frame, PartyPopper, Flower2, Footprints, PawPrint, Sprout,
-  Balloon, HousePlug, Trees, Laptop, LayoutGrid, FireExtinguisher
+  Balloon, HousePlug, Trees, Laptop, LayoutGrid, FireExtinguisher, PackageOpen
 } from "lucide-react"
 import type { LucideIcon } from "lucide-react"
 
@@ -92,6 +92,7 @@ export const MASTER_CATEGORIES = {
       { label: "Accesorios", icon: Gem, bg: "bg-pink-50", color: "text-pink-600" },
       { label: "Cuero Argentino", icon: Briefcase, bg: "bg-stone-50", color: "text-stone-600" }, // <-- Ubicado según la C
       { label: "Elementos de seguridad", icon: HardHat, bg: "bg-stone-50", color: "text-stone-600" },
+      { label: "Envases e Insumos", icon: PackageOpen, bg: "bg-stone-50", color: "text-stone-600" },
       { label: "Fábrica de Espumantes", icon: Wine, bg: "bg-rose-50", color: "text-rose-700" },
       { label: "Forrajería", icon: Package, bg: "bg-amber-50", color: "text-amber-700" },
       { label: "Hogar", icon: Armchair, bg: "bg-orange-50", color: "text-orange-700" },
