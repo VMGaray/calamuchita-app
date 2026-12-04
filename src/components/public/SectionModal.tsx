@@ -18,7 +18,7 @@ import {
   PartyPopper, ChefHat, Mic, Medal, Wind, Palette, Baby,
   Store, Salad, Shirt, Gem, MoreHorizontal,
   Clock3, Landmark, Lightbulb, Bus, Info,
-  Armchair, Dog, Smartphone, FlaskConical, Printer, Briefcase, Dumbbell, Timer, Tag, Wheat, Wine, Cog, Snowflake, CreditCard, Sofa, Target, FileText, Fence, Cake, Sun, PenTool, Brush, Frame, Pizza, Beef, Flower2, Footprints, Sprout, Gift, FireExtinguisher, PersonStanding
+  Armchair, Dog, Smartphone, FlaskConical, Printer, Briefcase, Dumbbell, Timer, Tag, Wheat, Wine, Cog, Snowflake, CreditCard, Sofa, Target, FileText, Fence, Cake, Sun, PenTool, Brush, Frame, Pizza, Beef, Flower2, Footprints, Sprout, Gift, FireExtinguisher, PersonStanding, PackageOpen
 } from "lucide-react"
 
 const categoryIcons: Record<string, any> = {
@@ -56,7 +56,7 @@ const categoryIcons: Record<string, any> = {
   "Aberturas de aluminio": Frame, "Fábrica de Espumantes": Wine, "Forrajería": Package, "Hogar": Armchair, "Imprenta": Printer, "Indumentaria": Shirt, "Mascotas": Dog, "Niños": Baby,
   "Peluquería canina": Scissors, "Petshop": PawPrint, "Vivero": Sprout,
   "Pagos y Agencias": CreditCard, "Regalería": Gift, "Matafuegos": FireExtinguisher, "Elementos de seguridad": HardHat,
-  "Cuero Argentino": Briefcase,
+  "Cuero Argentino": Briefcase, "Envases e Insumos": PackageOpen,
   "Tecnología": Smartphone, "Vehículos": Car, "Verdulería": Leaf, "Veterinarias": PawPrint,
   "Culturales": Palette, "Deportivos": Medal, "Festivales": PartyPopper,
   "Gastronomía": ChefHat, "Infantiles": Baby, "Música": Mic,

@@ -109,6 +109,7 @@ const SUBCAT_LABELS: Record<string, string> = {
   // commerce
   "aberturas-aluminio": "Aberturas de aluminio",
   "elementos-seguridad": "Elementos de seguridad",
+  "envases-insumos": "Envases e Insumos",
   "fabrica-espumantes": "Fábrica de Espumantes",
   forrajeria:    "Forrajería",
   hogar:         "Hogar",
