@@ -473,6 +473,26 @@ export default function DirectorioDetalle({ business, section, promoGroup = null
           </div>
         </AnimateIn>
 
+        {/* Horarios — solo mobile (en desktop van en la columna izquierda) */}
+        {business.business_hours?.length > 0 && (
+          <AnimateIn>
+            <div className={`${cardClass} md:hidden`}>
+              <p className="text-xs font-semibold uppercase tracking-wider text-stone-400 mb-3">Horarios</p>
+              <HorariosSemana hours={business.business_hours} todayIdx={todayIdx} variant="light" />
+              {(business.has_24h_guard || business.appointment_system) && (
+                <div className="mt-3 pt-3 border-t border-stone-100">
+                  {business.has_24h_guard && (
+                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold" style={{ background: "rgba(45,69,48,0.07)", color: "#2D4530" }}>
+                      ✦ Guardia 24 hs
+                    </span>
+                  )}
+                  {business.appointment_system && <p className="text-xs text-stone-500 mt-2">{business.appointment_system}</p>}
+                </div>
+              )}
+            </div>
+          </AnimateIn>
+        )}
+
         {/* Sucursales */}
         <Sucursales branches={business.branches} waText={waText} onLead={recordLead} className={cardClass} />
 
