@@ -23,9 +23,9 @@ import { extractYoutubeId } from "@/lib/utils/youtube"
 import { hoyAR } from "@/lib/utils/fechas"
 import { isOpenNow } from "@/lib/utils/horarios"
 import Sucursales from "@/components/public/Sucursales"
+import HorariosSemana from "@/components/public/HorariosSemana"
 import PromoCoupon, { type PromoGroup } from "@/components/public/PromoCoupon"
 
-const DAY = ["Domingo", "Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado"]
 const GUEST_KEY = "calamuchita_app_guest"
 
 interface GuestDetails { name: string; phone: string }
@@ -466,27 +466,7 @@ export default function NegocioDetalle({ business, promoGroup = null }: Props) {
                   Horarios
                 </p>
               </div>
-              <div className="space-y-0">
-                {Array.from(hoursByDay.entries()).map(([day, rows]) => {
-                  const isToday = day === todayIdx
-                  const first   = rows[0]
-                  const timeStr = first.is_closed
-                    ? "Cerrado"
-                    : rows.length > 1
-                    ? rows.map((r: any) => `${r.opens_at.slice(0, 5)}–${r.closes_at.slice(0, 5)}`).join(" · ")
-                    : `${first.opens_at.slice(0, 5)} — ${first.closes_at.slice(0, 5)}`
-                  return (
-                    <div key={day} className="flex justify-between items-center py-1.5 border-b border-stone-100 last:border-0 text-sm gap-3">
-                      <span className="shrink-0" style={{ color: isToday ? "#2D4530" : "rgba(45,69,48,0.50)", fontWeight: isToday ? 700 : 500 }}>
-                        {DAY[day]}
-                      </span>
-                      <span className="text-right" style={{ color: first.is_closed ? "#C4B9A8" : "#2D4530", fontWeight: isToday ? 700 : 600 }}>
-                        {timeStr}
-                      </span>
-                    </div>
-                  )
-                })}
-              </div>
+              <HorariosSemana hours={business.business_hours} todayIdx={todayIdx} variant="light" />
             </div>
           )}
 
