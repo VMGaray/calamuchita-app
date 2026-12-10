@@ -21,6 +21,7 @@ import BackButton from "@/components/ui/BackButton"
 import { businessProfileUrl } from "@/lib/utils/business"
 import { isOpenNow } from "@/lib/utils/horarios"
 import Sucursales from "@/components/public/Sucursales"
+import HorariosSemana from "@/components/public/HorariosSemana"
 import PromoCoupon, { type PromoGroup } from "@/components/public/PromoCoupon"
 
 function WaIcon({ size = 14 }: { size?: number }) {
@@ -334,19 +335,7 @@ export default function DirectorioDetalle({ business, section, promoGroup = null
                   <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
                   Horarios
                 </p>
-                <div className="space-y-1.5">
-                  {[0,1,2,3,4,5,6].map(dayIdx => {
-                    const h = business.business_hours.find((x: any) => x.day_of_week === dayIdx)
-                    const isToday = dayIdx === todayIdx
-                    const dayNames = ["Dom","Lun","Mar","Mié","Jue","Vie","Sáb"]
-                    return (
-                      <div key={dayIdx} className={`flex justify-between text-xs ${isToday ? "text-white font-bold" : "text-white/50"}`}>
-                        <span>{dayNames[dayIdx]}</span>
-                        <span>{!h || h.is_closed ? "Cerrado" : `${h.opens_at?.slice(0,5)} — ${h.closes_at?.slice(0,5)}`}</span>
-                      </div>
-                    )
-                  })}
-                </div>
+                <HorariosSemana hours={business.business_hours} todayIdx={todayIdx} variant="dark" />
                 {(business.has_24h_guard || business.appointment_system) && (
                   <div className="mt-3 pt-3 border-t border-white/10">
                     {business.has_24h_guard && (
