@@ -5,7 +5,7 @@
 
 export const HOLIDAY_SEASON = {
   start: { month: 12, day: 14 }, // 15/12 inclusive
-  end: { month: 1, day: 6 },     // 06/01 inclusive
+  end: { month: 1, day: 4 },     // 06/01 inclusive
 } as const
 
 const AR_TIMEZONE = "America/Argentina/Cordoba"
