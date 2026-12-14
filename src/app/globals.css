@@ -117,3 +117,31 @@ h1, h2, h3 {
     contain-intrinsic-size: none;
   }
 }
+
+/* ── Decoración de fiestas (src/components/holiday) ───────────────── */
+.holiday-flake {
+  position: absolute;
+  top: -12px;
+  border-radius: 9999px;
+  box-shadow: 0 0 3px rgba(45, 69, 48, 0.18);
+  will-change: transform;
+  animation-name: holiday-snow-fall;
+  animation-timing-function: linear;
+  animation-fill-mode: both;
+}
+@keyframes holiday-snow-fall {
+  0%   { transform: translate3d(0, 0, 0); }
+  50%  { transform: translate3d(var(--drift, 0px), 55vh, 0); }
+  100% { transform: translate3d(0, 110vh, 0); }
+}
+.holiday-bulb {
+  animation: holiday-twinkle 1.8s ease-in-out infinite;
+}
+@keyframes holiday-twinkle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.45; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .holiday-snow { display: none; }
+  .holiday-bulb { animation: none; }
+}

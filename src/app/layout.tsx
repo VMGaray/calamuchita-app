@@ -17,6 +17,7 @@ import BackToTopButton from "@/components/ui/BackToTopButton"
 import InstallPrompt from "@/components/ui/InstallPrompt" // ✨ Importamos el cartel de instalación
 import PwaTracker from "@/components/PwaTracker"
 import MetaPixel from "@/components/MetaPixel"
+import HolidayDecor from "@/components/holiday/HolidayDecor"
 import { SITE_URL } from "@/lib/seo"
 
 export const metadata: Metadata = {
@@ -77,6 +78,9 @@ export default function RootLayout({
 
         {/* Meta Pixel (ID en NEXT_PUBLIC_META_PIXEL_ID) */}
         <MetaPixel />
+
+        {/* Nieve + saludo de fiestas: se enciende solo entre las fechas de src/lib/holiday.ts */}
+        <HolidayDecor />
       </body>
     </html>
   )
