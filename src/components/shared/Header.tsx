@@ -7,6 +7,8 @@ import { motion, AnimatePresence } from "framer-motion"
 import { loadSupabase } from "@/lib/supabase/lazy"
 import { useRouter, usePathname } from "next/navigation"
 import ConfirmModal from "@/components/ui/ConfirmModal"
+import HolidayLights from "@/components/holiday/HolidayLights"
+import { useHolidaySeason } from "@/lib/hooks/useHolidaySeason"
 
 export default function Header() {
   const router = useRouter()
@@ -15,6 +17,7 @@ export default function Header() {
   const [profile, setProfile] = useState<any>(null)
   const [menuOpen, setMenuOpen] = useState(false)
   const [logoutConfirmOpen, setLogoutConfirmOpen] = useState(false)
+  const holiday = useHolidaySeason()
 
   // El header necesita fondo sólido cuando no hay hero oscuro detrás.
   // usePathname() se actualiza en cada navegación cliente, a diferencia de
@@ -80,7 +83,10 @@ export default function Header() {
         <div className="h-16 flex items-center justify-between gap-2">
 
           {/* ── IZQUIERDA: Logo + accesos rápidos ── */}
-          <div className="flex items-center gap-2 sm:gap-4 min-w-0 pointer-events-auto">
+          <div className="relative flex items-center gap-2 sm:gap-4 min-w-0 pointer-events-auto">
+
+            {/* Guirnalda de fiestas (capa absoluta sobre el logo; el logo no se toca) */}
+            {holiday && <HolidayLights solid={solid} />}
 
             {/* Logo */}
             <Link href="/" className="flex items-center gap-1.5 sm:gap-2 flex-shrink-0 -ml-1 sm:-ml-3">
