@@ -7,7 +7,7 @@ import { motion, AnimatePresence } from "framer-motion"
 import { loadSupabase } from "@/lib/supabase/lazy"
 import { useRouter, usePathname } from "next/navigation"
 import ConfirmModal from "@/components/ui/ConfirmModal"
-import HolidayLights from "@/components/holiday/HolidayLights"
+import HolidayGarland from "@/components/holiday/HolidayGarland"
 import { useHolidaySeason } from "@/lib/hooks/useHolidaySeason"
 
 export default function Header() {
@@ -79,14 +79,14 @@ export default function Header() {
         background: "transparent",
       }}
     >
+      {/* Guirnalda de fiestas a lo ancho, detrás del contenido (no tapa botones) */}
+      {holiday && <HolidayGarland />}
+
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="h-16 flex items-center justify-between gap-2">
 
           {/* ── IZQUIERDA: Logo + accesos rápidos ── */}
           <div className="relative flex items-center gap-2 sm:gap-4 min-w-0 pointer-events-auto">
-
-            {/* Guirnalda de fiestas (capa absoluta sobre el logo; el logo no se toca) */}
-            {holiday && <HolidayLights solid={solid} />}
 
             {/* Logo */}
             <Link href="/" className="flex items-center gap-1.5 sm:gap-2 flex-shrink-0 -ml-1 sm:-ml-3">
